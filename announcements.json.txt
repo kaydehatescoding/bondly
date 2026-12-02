@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-11-29-review",
+  "date": "2026-11-29",
+  "icon": "↩️",
+  "title": "See the answer, review the last question",
+  "body": "After a wrong answer, drag the feedback bar down (or tap its handle) to see the options with the correct one highlighted. Tap ↩ Previous next to the question number to look back at earlier questions in the lesson."
+ },
+ {
+  "id": "2026-11-29-draw",
+  "date": "2026-11-29",
+  "icon": "✏️",
+  "title": "Scratchpad: draw on questions",
+  "body": "Tap ✏️ Draw under any question (or inside the AI tutor) to sketch, circle or cross out options. Pick a colour, erase or undo. Your drawings are now saved on this device, so they are still there next time you meet the question."
+ },
+ {
+  "id": "2026-11-27-discuss",
+  "date": "2026-11-27",
+  "icon": "💬",
+  "title": "Question discussions",
+  "body": "After you answer a question, tap “Discuss” to ask a doubt or report a wrong answer, question or diagram. Everyone can see and reply."
+ },
+ {
+  "id": "2026-11-27-friends",
+  "date": "2026-11-27",
+  "icon": "👋",
+  "title": "Friends and weak-spot analysis",
+  "body": "Choose a username on the Leaderboard tab’s Friends view, add friends by username and compare scores. On your Profile, see which chapters are your weakest and practise your mistakes."
+ },
+ {
+  "id": "2026-11-27-completed",
+  "date": "2026-11-27",
+  "icon": "✅",
+  "title": "Completed questions",
+  "body": "Each chapter now shows how many questions you have answered correctly. New questions come first, and ones you have done before are marked “Done before”."
+ },
+ {
+  "id": "2026-11-27-fixes",
+  "date": "2026-11-27",
+  "icon": "🛠️",
+  "title": "Biology question fixes",
+  "body": "We repaired Biology questions that had missing statements, wrong figures or stray tags, and corrected the 2015 Q6 answer. Questions we could not recover were removed."
+ },
+ {
+  "id": "2026-11-26-ai-tutor",
+  "date": "2026-11-26",
+  "icon": "🤖",
+  "title": "New: AI tutor",
+  "body": "After you answer a question, tap “Ask AI about this” to get an explanation. It needs a free Google Gemini key, set up in about a minute."
+ },
+ {
+  "id": "2026-11-24-biology",
+  "date": "2026-11-24",
+  "icon": "🧬",
+  "title": "Biology Semester 1 and 2 expanded",
+  "body": "Chapters 1 to 14 now include many more past-year questions with figures. Chapters 8 and 9 are now in Semester 2."
+ }
+]
